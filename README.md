@@ -1,0 +1,1 @@
+# funniest-lazy-one-liner
